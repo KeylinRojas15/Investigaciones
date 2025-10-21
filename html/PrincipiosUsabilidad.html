@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principios de Usabilidad</title>
+    <link rel="stylesheet" href="../css/PrincipiosUsabilidad.css">
+</head>
+<body>
+        <div id="volver">
+        <a href="Usabilidad.html">
+            <img src="../resources/seo/Volver.png" alt="Volver">
+        </a>
+        </div>
+
+    <header class="encabezado">
+        <div class="encabezado-content">
+            <h1>Las 10 Heurísticas de Jakob Nielsen</h1>
+            <p class="subtitulo">versión página Minimalista</p>
+        </div>
+    </header>
+    <nav class="nav-rapida">
+        <ul>
+            <li><a href="#principios">Los 10 Principios</a></li>
+            <li><a href="#aplicacion">Video Ilustrativo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="principios" class="seccion seccion-alt">
+            <div class="contenedor">
+                <h2>Los 10 Principios Heurísticos</h2>
+
+                <div class="principio-grid">
+                    <!-- 1 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">01</div>
+                        <h3>Visibilidad del Estado del Sistema</h3>
+                        <p>El sistema debe mantener informados a los usuarios sobre lo que está ocurriendo mediante retroalimentación apropiada y oportuna.</p>
+                        <div id="upload-demo">
+                            <button onclick="simulateUpload()">Subir Archivo</button>
+                            <div id="progress-bar"></div>
+                            <p id="status-message"></p>
+                        </div>
+                        <p><small>Ejemplo: Barra de progreso muestra el estado de carga.</small></p>
+                    </article>
+
+                    <!-- 2 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">02</div>
+                        <h3>Coincidencia entre el Sistema y el Mundo Real</h3>
+                        <p>El sistema debe hablar el lenguaje de los usuarios, con palabras, frases y conceptos familiares.</p>
+                        <div class="icon-container">
+                            <div class="icon-item">
+                                <span>🗑️</span>
+                                <p>Papelera</p>
+                            </div>
+                            <div class="icon-item">
+                                <span>💾</span>
+                                <p>Guardar</p>
+                            </div>
+                            <div class="icon-item">
+                                <span>🔍</span>
+                                <p>Buscar</p>
+                            </div>
+                        </div>
+                        <p><small>Ejemplo: Íconos universales que todos reconocen.</small></p>
+                    </article>
+
+                    <!-- 3 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">03</div>
+                        <h3>Control y Libertad del Usuario</h3>
+                        <p>Los usuarios necesitan una "salida de emergencia" para deshacer acciones no deseadas.</p>
+                        <div>
+                            <button onclick="deleteItem()">Eliminar Elemento</button>
+                            <button id="undo-btn" onclick="undoDelete()" disabled>↶ Deshacer</button>
+                            <p id="delete-status"></p>
+                        </div>
+                        <p><small>Ejemplo: Botón de deshacer disponible tras eliminar.</small></p>
+                    </article>
+
+                    <!-- 4 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">04</div>
+                        <h3>Consistencia y Estándares</h3>
+                        <p>Los usuarios no deberían tener que preguntarse si diferentes palabras, situaciones o acciones significan lo mismo.</p>
+                        <div class="consistent-buttons">
+                            <button>Aceptar</button>
+                            <button>Continuar</button>
+                            <button>Confirmar</button>
+                        </div>
+                        <p><small>Ejemplo: Todos los botones principales usan el mismo estilo.</small></p>
+                    </article>
+
+                    <!-- 5 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">05</div>
+                        <h3>Prevención de Errores</h3>
+                        <p>Mejor que mensajes de error es un diseño cuidadoso que prevenga los problemas antes de que ocurran.</p>
+                        <div>
+                            <label>Correo electrónico:</label>
+                            <input type="email" id="email-input" placeholder="usuario@ejemplo.com" required>
+                            <button id="submit-email" onclick="validateEmail()">Enviar</button>
+                            <p id="email-validation"></p>
+                        </div>
+                        <p><small>Ejemplo: Validación de formato de correo antes de enviar.</small></p>
+                    </article>
+
+                    <!-- 6 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">06</div>
+                        <h3>Reconocer en Lugar de Recordar</h3>
+                        <p>Minimizar la carga de memoria del usuario mostrando objetos y acciones visibles.</p>
+                        <div>
+                            <p><strong>Últimas búsquedas:</strong></p>
+                            <ul class="search-history">
+                                <li>🔍 Usabilidad web</li>
+                                <li>🔍 Diseño UX</li>
+                                <li>🔍 Jakob Nielsen</li>
+                            </ul>
+                        </div>
+                        <p><small>Ejemplo: Historial de búsquedas recientes visible.</small></p>
+                    </article>
+
+                    <!-- 7 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">07</div>
+                        <h3>Flexibilidad y Eficiencia de Uso</h3>
+                        <p>Permitir atajos para usuarios expertos sin afectar la experiencia de los principiantes.</p>
+                        <div class="shortcuts-panel">
+                            <p><strong>Atajos disponibles:</strong></p>
+                            <p>Ctrl + S = Guardar</p>
+                            <p>Ctrl + Z = Deshacer</p>
+                            <p>Ctrl + F = Buscar</p>
+                        </div>
+                        <p><small>Ejemplo: Listado de atajos de teclado para usuarios avanzados.</small></p>
+                    </article>
+
+                    <!-- 8 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">08</div>
+                        <h3>Diseño Estético y Minimalista</h3>
+                        <p>Los diálogos no deben contener información irrelevante o rara vez necesaria.</p>
+                        <div class="minimal-box">
+                            <h4>Bienvenido</h4>
+                            <p>Tu cuenta está lista</p>
+                            <button>Continuar</button>
+                        </div>
+                        <p><small>Ejemplo: Mensaje simple con solo la información esencial.</small></p>
+                    </article>
+
+                    <!-- 9 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">09</div>
+                        <h3>Ayudar a Reconocer y Recuperarse de Errores</h3>
+                        <p>Los mensajes de error deben ser claros, precisos y ofrecer soluciones.</p>
+                        <div class="error-box">
+                            <p><strong>❌ Error de conexión</strong></p>
+                            <p>No se pudo conectar al servidor.</p>
+                            <button>Reintentar</button>
+                        </div>
+                        <p><small>Ejemplo: Mensaje de error claro con opción de solución.</small></p>
+                    </article>
+
+                    <!-- 10 -->
+                    <article class="principio-card">
+                        <div class="principio-numero">10</div>
+                        <h3>Ayuda y Documentación</h3>
+                        <p>Aunque lo ideal es que el sistema sea intuitivo, puede ser necesaria documentación o tutoriales.</p>
+                        <div class="help-panel">
+                            <p><strong>💡 ¿Necesitas ayuda?</strong></p>
+                            <a href="#">Ver guía rápida</a> | 
+                            <a href="#">Preguntas frecuentes</a> | 
+                            <a href="#">Contactar soporte</a>
+                        </div>
+                        <p><small>Ejemplo: Panel de ayuda con enlaces a recursos útiles.</small></p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="aplicacion" class="seccion">
+            <div class="contenedor">
+                <h2>Video Ilustrativo</h2>
+                <div id="box">
+                <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/MV_bIRWy8_A"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+    <div id="Nombre">
+        <p><b>Keylin Rojas Obando</b></p>
+    </div>
+    <div id="Referencias">
+        <p><b>Referencias</b></p>
+        <ul>
+        <li><a href="https://profile.es/blog/los-10-principios-de-usabilidad-web-de-jakob-nielsen/" target="_blank">PROFILE</a></li>
+        <li><a href="https://www.unir.net/revista/marketing-comunicacion/que-es-usabilidad-web/" target="_blank">UNIR</a></li>
+        </ul>
+    </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,331 @@
+
+
+/* Nubes más pequeñas y centradas */
+.nubes {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2px;
+    margin-top: 10px;
+}
+
+.nubes img {
+    width: 400px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+
+.nubes img:hover { /* Agregado el hover(animación) aquí */
+    box-shadow: none;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* Mover la nube del medio un poco abajo */
+.nube-usabilidad img {
+    margin-top: 50px;
+}
+
+.superpuesto {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 200px;
+}
+
+
+
+.superpuesto h2 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-47%, -50%);
+    z-index: 1;
+    width: 100%;
+    font-size: 2.5rem;
+    color: #f1ead0;
+    pointer-events: none;
+}
+
+
+.superpuesto img[alt="Luna"] {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-95%, -78%);
+    z-index: 2;
+    width: 190px;
+    height: auto;
+    pointer-events: visible;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 0 20px 0;
+}
+
+header img[alt="Luna"] {
+    width: 190px;
+    height: auto;
+    margin: 20px 0 10px 0;
+    display: block;
+
+}
+
+h1{
+    text-align: center;
+    color: #F3C8DD;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.1;
+    width: 100%;
+}
+
+h2{
+    text-align: center;
+    color: #f1ead0;
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('../resources/Fondo.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    min-height: 100vh;
+    font-family: 'MoreSugar', Arial, sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+#footer {
+    width: 100%;
+    background-color: #4B1535;
+    color: #f1ead0; /* Cambiado a color claro para mejor contraste */
+    text-align: center;
+    padding: 16px 0;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+}
+
+
+
+@font-face {
+    font-family: 'MoreSugar';
+    src: url(../fonts/MoreSugar.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*  RESPONSIVIDAD */
+
+/* Tablets (pantallas medianas) */
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 32px;
+    }
+    
+    .superpuesto h2 {
+        font-size: 2rem;
+    }
+    
+    .nubes img {
+        width: 300px;
+    }
+    
+    .nube-usabilidad img {
+        margin-top: 35px;
+    }
+    
+    .superpuesto img[alt="Luna"] {
+        width: 150px;
+    }
+}
+
+/* Móviles grandes y tablets pequeñas */
+@media (max-width: 768px) {
+    header {
+        padding: 30px 10px 15px 10px;
+    }
+    
+    h1 {
+        font-size: 28px;
+    }
+    
+    .superpuesto {
+        height: 150px;
+    }
+    
+    .superpuesto h2 {
+        font-size: 1.8rem;
+        transform: translate(-47%, -50%);
+    }
+    
+    .superpuesto img[alt="Luna"] {
+        width: 120px;
+        transform: translate(-95%, -75%);
+    }
+    
+    .nubes {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        margin-top: 20px;
+    }
+    
+    .nubes img {
+        width: 250px;
+    }
+    
+    .nube-usabilidad img {
+        margin-top: 0;
+    }
+    
+    .nubes img:hover {
+        transform: scale(1.1);
+    }
+    
+    #footer {
+        padding: 12px 10px;
+        position: relative;
+    }
+    
+    #footer h2 {
+        font-size: 0.9rem;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    header {
+        padding: 20px 10px 10px 10px;
+    }
+    
+    h1 {
+        font-size: 24px;
+        padding: 0 10px;
+    }
+    
+    .superpuesto {
+        height: 120px;
+        margin-bottom: 10px;
+    }
+    
+    .superpuesto h2 {
+        font-size: 1.5rem;
+    }
+    
+    .superpuesto img[alt="Luna"] {
+        width: 90px;
+        transform: translate(-95%, -70%);
+    }
+    
+    .nubes {
+        gap: 15px;
+        padding: 0 10px;
+    }
+    
+    .nubes img {
+        width: 200px;
+        max-width: 90%;
+    }
+    
+    #footer h2 {
+        font-size: 0.8rem;
+        padding: 0 10px;
+    }
+}
+
+/* Móviles muy pequeños */
+@media (max-width: 360px) {
+    h1 {
+        font-size: 20px;
+    }
+    
+    .superpuesto h2 {
+        font-size: 1.3rem;
+    }
+    
+    .superpuesto img[alt="Luna"] {
+        width: 70px;
+    }
+    
+    .nubes img {
+        width: 180px;
+    }
+    
+    #footer h2 {
+        font-size: 0.75rem;
+    }
+}
+
+/* Landscape en móviles */
+@media (max-height: 500px) and (orientation: landscape) {
+    header {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+    
+    .superpuesto {
+        height: 100px;
+    }
+    
+    .superpuesto h2 {
+        font-size: 1.4rem;
+    }
+    
+    .superpuesto img[alt="Luna"] {
+        width: 80px;
+    }
+    
+    .nubes {
+        flex-direction: row;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    
+    .nubes img {
+        width: 150px;
+    }
+    
+    .nube-usabilidad img {
+        margin-top: 20px;
+    }
+    
+    #footer {
+        position: relative;
+        padding: 8px;
+    }
+}

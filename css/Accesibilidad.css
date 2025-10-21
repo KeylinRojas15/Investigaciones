@@ -1,0 +1,311 @@
+    @font-face {
+    font-family: 'MoreSugar';
+    src: url(../fonts/MoreSugar.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    }
+
+    body {
+    background-image: url('../resources/Fondo.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    min-height: 100vh;
+    font-family: 'MoreSugar', Arial, sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    }
+
+    /* --- Imagen de volver --- */
+    #volver img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 10px auto 0;
+    padding: 0;
+    transition: transform 0.3s ease;
+    }
+    #volver img:hover {
+    transform: scale(1.5);
+    cursor: pointer;
+    }
+
+    /* --- Navegación rápida --- */
+    #navegacion-rapida {
+    width: 96%;
+    margin: 10px auto;
+    padding: 2px 18px;
+    box-sizing: border-box;
+    font-size: 1.3em;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    }
+
+    #menu-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    background: #34345B;
+    font-size: 1em;
+    border-radius: 6px;
+    margin-top: 20px;
+    padding: 0.5em;
+    }
+
+    #menu-nav ul {
+    display: flex;
+    gap: 100px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+
+    #menu-nav a {
+    padding: 0.5em;
+    color: #F3C8DD;
+    text-decoration: none;
+    border-radius: 6px;
+    }
+    #menu-nav a:hover {
+    background: #71557A;
+    color: #fff;
+    }
+
+    /* --- Layout principal --- */
+    #outer {
+    background: #F3C8DD;
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 24px #18181822;
+    border-radius: 10px;
+    }
+
+    #header-content {
+    text-align: center;
+    color: #4B1535;
+    }
+
+    .seo-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 0 auto;
+    width: 90%;
+    flex-wrap: wrap;
+    text-align: left;
+    }
+
+    .seo-texto {
+    flex: 1 1 500px;
+    font-size: 20px;
+    color: inherit;
+    }
+
+    .SeoImagen {
+    flex: 0 1 350px;
+    text-align: center;
+    }
+    .SeoImagen img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    }
+
+    #QueEsSeo img {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto 2px auto;
+    }
+
+    /* --- Secciones principales --- */
+    main > section {
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 24px #18181822;
+    border-radius: 10px;
+    }
+
+    main > #Importancia {
+    background-color: #4B1535;
+    color: #F3C8DD;
+    }
+    main > #Principios {
+    background-color: #D183A9;
+    color: #F1EAD0;
+    padding: 40px 20px;
+    }
+
+
+    p { margin-bottom: 8px; }
+    h2 { margin-top: 10px; margin-bottom: 6px; }
+
+    /* ===== ESTILOS PARA LOS 4 PRINCIPIOS WCAG ===== */
+    .principios-wcag-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    .principios-titulo {
+        font-size: 2.8rem;
+        color: #F3C8DD;
+        text-align: center;
+        margin-bottom: 16px;
+        font-weight: bold;
+    }
+
+    .principios-intro {
+        text-align: center;
+        font-size: 1.2rem;
+        color: #F1EAD0;
+        margin-bottom: 40px;
+        max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.6;
+    }
+
+    .wcag-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 28px;
+        margin-top: 40px;
+    }
+
+    .wcag-card {
+        background: #F1EAD0;
+        color: #34345B;
+        padding: 28px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .wcag-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    }
+
+    .wcag-icono {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #F1EAD0;
+        margin-bottom: 20px;
+    }
+
+    .wcag-icono.perceptible {
+        background: linear-gradient(135deg, #4B1535, #71557A);
+    }
+
+    .wcag-icono.operable {
+        background: linear-gradient(135deg, #71557A, #D183A9);
+    }
+
+    .wcag-icono.comprensible {
+        background: linear-gradient(135deg, #D183A9, #F3C8DD);
+    }
+
+    .wcag-icono.robusto {
+        background: linear-gradient(135deg, #34345B, #4B1535);
+    }
+
+    .wcag-card h2 {
+        font-size: 1.8rem;
+        color: #4B1535;
+        margin-bottom: 12px;
+        margin-top: 0;
+    }
+
+    .wcag-card > p {
+        font-size: 1.05rem;
+        color: #34345B;
+        margin-bottom: 20px;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    .codigo-ejemplo {
+        background: #34345B;
+        padding: 16px;
+        border-radius: 8px;
+        margin: 20px 0;
+        border-left: 4px solid #D183A9;
+    }
+
+    .codigo-ejemplo h3 {
+        font-size: 1.1rem;
+        color: #F3C8DD;
+        margin-bottom: 12px;
+        margin-top: 0;
+    }
+
+    .codigo-ejemplo pre {
+        margin: 0;
+        overflow-x: auto;
+    }
+
+    .codigo-ejemplo code {
+        font-family: 'Courier New', monospace;
+        font-size: 0.9rem;
+        color: #F1EAD0;
+        line-height: 1.6;
+        display: block;
+        white-space: pre;
+    }
+
+    .explicacion {
+        font-size: 0.95rem;
+        color: #4B1535;
+        font-style: italic;
+        margin-top: 12px;
+        padding: 12px;
+        background: rgba(243, 200, 221, 0.3);
+        border-radius: 6px;
+        border-left: 3px solid #D183A9;
+        text-align: left;
+    }
+
+    /* --- Footer --- */
+    #footer {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    background: #4B1535;
+    padding: 15px 0;
+    }
+
+    #footer > div {
+    flex: 1;
+    padding: 0 10px;
+    box-sizing: border-box;
+    }
+
+    #Nombre p,
+    #Referencias p,
+    #Referencias li,
+    #Referencias a {
+    color: #F1EAD0;
+    }

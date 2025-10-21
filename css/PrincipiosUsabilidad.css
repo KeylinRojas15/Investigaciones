@@ -1,0 +1,351 @@
+
+body {
+    background-color: #F1EAD0;
+    color: #34345B;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+#volver img {
+    width: 300px;
+    display: block;
+    margin: 10px auto;
+    transition: transform 0.3s ease;
+}
+#volver img:hover {
+    transform: scale(1.5);
+}
+
+
+.encabezado {
+    background-color: #4B1535;
+    color: #F1EAD0;
+    text-align: center;
+    padding: 60px 20px;
+}
+.encabezado h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.subtitulo {
+    font-size: 1.1rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+
+.nav-rapida {
+    background-color: #34345B;
+    padding: 10px 0;
+    text-align: center;
+}
+.nav-rapida ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav-rapida li {
+    display: inline-block;
+    margin: 0 15px;
+}
+.nav-rapida a {
+    color: #F1EAD0;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+.nav-rapida a:hover {
+    background-color: #71557A;
+}
+
+
+.seccion {
+    padding: 40px 20px;
+    text-align: center;
+}
+.seccion h2 {
+    color: #4B1535;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.principio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+
+.principio-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    border-left: 4px solid #D183A9;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.principio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.principio-numero {
+    font-size: 2rem;
+    color: #F3C8DD;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.principio-card h3 {
+    color: #4B1535;
+    font-size: 1.3rem;
+    margin: 10px 0;
+}
+.principio-card p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+
+.principio-img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+    transition: transform 0.2s;
+}
+.principio-img:hover {
+    transform: scale(1.1);
+}
+
+.principio-card button {
+    background-color: #4B1535;
+    color: #F1EAD0;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+.principio-card button:hover {
+    background-color: #71557A;
+}
+.principio-card button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+.principio-card input {
+    padding: 8px 12px;
+    border: 2px solid #D183A9;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+.principio-card input:focus {
+    outline: none;
+    border-color: #4B1535;
+}
+
+
+#progress-bar {
+    width: 0%;
+    height: 20px;
+    background: #4B1535;
+    transition: width 2s;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+#status-message {
+    font-weight: bold;
+    color: #4B1535;
+    margin-top: 10px;
+}
+
+
+.principio-card .icon-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 10px 0;
+}
+.principio-card .icon-item {
+    text-align: center;
+}
+.principio-card .icon-item span {
+    font-size: 40px;
+}
+.principio-card .icon-item p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+
+#undo-btn {
+    background: #ccc;
+    margin-left: 10px;
+}
+#undo-btn:not(:disabled) {
+    background: #4CAF50;
+}
+#delete-status {
+    font-weight: bold;
+    color: #4B1535;
+    margin-top: 10px;
+}
+
+
+.consistent-buttons {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.consistent-buttons button {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+#email-validation {
+    color: red;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+
+.search-history {
+    list-style: none;
+    padding: 0;
+}
+.search-history li {
+    padding: 5px;
+    background: #f0f0f0;
+    margin: 5px 0;
+    border-radius: 3px;
+    border-left: 3px solid #D183A9;
+}
+
+
+.shortcuts-panel {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    border: 2px solid #D183A9;
+}
+.shortcuts-panel p {
+    margin: 5px 0;
+    font-family: 'Courier New', monospace;
+}
+
+.minimal-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: white;
+    text-align: center;
+    border-radius: 5px;
+}
+.minimal-box h4 {
+    margin: 10px 0;
+    color: #4B1535;
+}
+.minimal-box button {
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.error-box {
+    background: #ffe6e6;
+    border-left: 4px solid #ff0000;
+    padding: 15px;
+    border-radius: 5px;
+}
+.error-box strong {
+    color: #ff0000;
+}
+.error-box button {
+    background: #ff0000;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+
+.help-panel {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 5px;
+    border: 2px solid #4B1535;
+}
+.help-panel a {
+    color: #4B1535;
+    text-decoration: none;
+    font-weight: bold;
+}
+.help-panel a:hover {
+    text-decoration: underline;
+}
+
+
+.principio-card iframe {
+    border-radius: 8px;
+    border: 2px solid #D183A9;
+    margin: 10px 0;
+}
+#box {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+#box iframe {
+    border-radius: 10px;
+    border: 3px solid #4B1535;
+}
+
+
+#footer {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    background: #4B1535;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+#footer p, #footer a {
+    color: #F1EAD0;
+}
+#footer a {
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+#footer a:hover {
+    opacity: 0.8;
+}
+#footer ul {
+    list-style: none;
+    padding: 0;
+}
+#footer li {
+    margin: 5px 0;
+}

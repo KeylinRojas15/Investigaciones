@@ -1,0 +1,234 @@
+@font-face {
+    font-family: 'MoreSugar';
+    src: url(../fonts/MoreSugar.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    }
+
+    body {
+    background-image: url('../resources/Fondo.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    min-height: 100vh;
+    font-family: 'MoreSugar', Arial, sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    }
+
+    /* --- Imagen de volver --- */
+    #volver img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 10px auto 0;
+    padding: 0;
+    transition: transform 0.3s ease;
+    }
+    #volver img:hover {
+    transform: scale(1.5);
+    cursor: pointer;
+    }
+
+    /* --- Navegación rápida --- */
+    #navegacion-rapida {
+    width: 96%;
+    margin: 10px auto;
+    padding: 2px 18px;
+    box-sizing: border-box;
+    font-size: 1.3em;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    }
+
+    #menu-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    background: #D183A9;
+    font-size: 1em;
+    border-radius: 6px;
+    margin-top: 20px;
+    padding: 0.5em;
+    }
+
+    #menu-nav ul {
+    display: flex;
+    gap: 100px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+
+    #menu-nav a {
+    padding: 0.5em;
+    color: #34345B;
+    text-decoration: none;
+    border-radius: 6px;
+    }
+    #menu-nav a:hover {
+    background: #F3C8DD;
+    color: #71557A;
+    }
+
+    /* --- Layout principal --- */
+    #outer {
+    background: #F1EAD0;
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 24px #18181822;
+    border-radius: 10px;
+    }
+
+    #header-content {
+    text-align: center;
+    color: #4B1535;
+    }
+
+    .Usabilidad-layout {
+    display: flex;
+    flex-direction: row-reverse; /* Imagen izquierda, texto derecha */
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 0 auto;
+    width: 90%;
+    flex-wrap: wrap;
+    text-align: left;
+    }
+
+    /* Imagen dentro del main */
+    .Usabilidad-layout .Usabilidad-imagen {
+    flex: 0 1 350px;
+    text-align: center;
+    }
+
+    .Usabilidad-layout .Usabilidad-imagen img {
+    width: 250px;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    }
+
+    .Usabilidad-layout .Usabilidad-texto {
+    flex: 1 1 500px;
+    font-size: 20px;
+    color: inherit;
+    }
+
+    .Usabilidad-imagen {
+    flex: 0 1 350px;
+    text-align: center;
+    }
+    .Usabilidad-imagen img {
+    width: 360px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    text-align: left;
+    gap: 10px;
+    }
+
+    #QueEsUsabilidad img {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin-right: 25px;
+    margin-left: auto;
+    }
+
+    /* --- Secciones principales --- */
+    main > section {
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 24px #18181822;
+    border-radius: 10px;
+
+    }
+
+    main > #Importancia {
+    background-color: #4B1535;
+    color: #F3C8DD;
+    flex-direction: row-reverse;
+    }
+    
+    main > #Importancia img{
+    width: 400px;
+    }
+
+    main > #QueEsDCU {
+    background-color: #71557A;
+    color: #F1EAD0;
+    }
+    main > #PrincipiosUsabilidad {
+    background-color: #F3C8DD;
+    color: #34345B;
+    }
+
+    #navegacion a {
+    color: #34345B;
+    }
+
+    p { margin-bottom: 8px; }
+    h2 { margin-top: 10px; margin-bottom: 6px; }
+
+    /* --- Tabla Usabilidad técnico --- */
+    .tabla {
+    overflow-x: auto;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    border: 2px solid #4B1535;
+    }
+    .tabla table {
+    width: 100%;
+    border-collapse: collapse;
+    }
+    .tabla th, .tabla td {
+    border: 1px solid #4B1535;
+    padding: 10px;
+    text-align: left;
+    color: #F1EAD0;
+    }
+    .tabla th {
+    background-color: #F3C8DD;
+    color: #4B1535;
+    }
+    #TablaTecnico tbody tr:hover {
+    background-color: #4B1535;
+    cursor: pointer;
+    }
+
+    /* --- Footer --- */
+    #footer {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    background: #4B1535;
+    padding: 15px 0;
+    }
+
+    #footer > div {
+    flex: 1;
+    padding: 0 10px;
+    box-sizing: border-box;
+    }
+
+    #Nombre p,
+    #Referencias p,
+    #Referencias li,
+    #Referencias a {
+    color: #F1EAD0;
+    }
+

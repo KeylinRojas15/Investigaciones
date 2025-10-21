@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accesibilidad Web</title>
+    <link rel="stylesheet" href="../css/Accesibilidad.css">
+</head>
+
+<body>
+    <div id="volver">
+    <a href="index.html">
+        <img src="../resources/seo/Volver.png" alt="Volver">
+    </a>
+    </div>
+
+    <div id="outer">
+    <header>
+        <div id="header-content">
+        <div class="seo-layout">
+            <div class="seo-texto">
+            <div id="QueEsSeo">
+                <img src="../resources/accesibilidad/QueEsAccesibilidad.png" alt="Que es Accesibilidad">
+            </div>
+            <p>
+                La accesibilidad web es la práctica de diseñar y desarrollar sitios web que sean utilizables por todas las personas, incluidas aquellas con discapacidades. Esto implica seguir pautas y principios que aseguren que el contenido sea accesible para todos los usuarios, independientemente de sus habilidades o discapacidades.
+            </p>
+            </div>
+            <div class="SeoImagen">
+            <img src="../resources/accesibilidad/AccesibilidadImagen.png" alt="Accesibilidad Imagen">
+            </div>
+        </div>
+        </div>
+    </header>
+    </div>
+
+    <nav id="navegacion-rapida">
+    <div id="menu-nav">
+        <ul>
+        <li><a href="#Importancia">Importancia</a></li>
+        <li><a href="#Principios">Principios de las WCAG</a></li>
+
+        </ul>
+    </div>
+    </nav>
+
+    <main>
+    <section id="Importancia">
+        <div class="seo-layout">
+        <div class="SeoImagen">
+            <img src="../resources/accesibilidad/ImagenImportancia.png" alt="Importancia de la Accesibilidad Web">
+        </div>
+        <div class="seo-texto">
+            <h1>Importancia de la Accesibilidad Web</h1>
+            <p>La accesibilidad web es crucial para garantizar que todas las personas, incluidas aquellas con discapacidades, puedan acceder y utilizar la información y los servicios en línea.</p>
+            <h2>¿Cómo puede mejorar la accesibilidad de su página?</h2>
+            <ul>
+            <li>Texto alternativo para las imágenes</li>
+            <li>Asegure un alto contraste de color entre el texto y el fondo</li>
+            <li>Estructure el contenido clara</li>
+            </ul>
+        </div>
+        </div>
+    </section>
+
+    <section id="Principios">
+        <div class="principios-wcag-container">
+            <h1 class="principios-titulo">Los 4 Principios WCAG</h1>
+            <p class="principios-intro">Las Pautas de Accesibilidad para el Contenido Web (WCAG) se basan en cuatro principios fundamentales que aseguran que el contenido web sea accesible para todos.</p>
+            
+            <div class="wcag-grid">
+
+                <article class="wcag-card">
+                    <div class="wcag-icono perceptible">1</div>
+                    <h2>Perceptible</h2>
+                    <p>La información y los componentes de la interfaz deben ser presentados de manera que los usuarios puedan percibirlos.</p>
+                    <div class="codigo-ejemplo">
+                        <h3>Ejemplo: Texto alternativo para imágenes</h3>
+                        <pre><code>&lt;img src="grafico.png" 
+     alt="Gráfico de barras que muestra 
+     el aumento de ventas del 25% 
+     en el último trimestre"&gt;</code></pre>
+                    </div>
+                    <p class="explicacion">El texto alternativo permite que usuarios con discapacidad visual comprendan el contenido de la imagen mediante lectores de pantalla.</p>
+                </article>
+
+                <article class="wcag-card">
+                    <div class="wcag-icono operable">2</div>
+                    <h2>Operable</h2>
+                    <p>Los componentes de la interfaz y la navegación deben ser operables por todos los usuarios.</p>
+                    <div class="codigo-ejemplo">
+                        <h3>Ejemplo: Navegación por teclado</h3>
+                        <pre><code>&lt;button 
+    onclick="enviarFormulario()" 
+    tabindex="0"
+    aria-label="Enviar formulario"&gt;
+    Enviar
+&lt;/button&gt;</code></pre>
+                    </div>
+                    <p class="explicacion">El atributo tabindex y aria-label aseguran que usuarios que solo usan teclado puedan navegar e interactuar con los elementos.</p>
+                </article>
+
+                <article class="wcag-card">
+                    <div class="wcag-icono comprensible">3</div>
+                    <h2>Comprensible</h2>
+                    <p>La información y el manejo de la interfaz deben ser comprensibles para todos los usuarios.</p>
+                    <div class="codigo-ejemplo">
+                        <h3>Ejemplo: Etiquetas claras en formularios</h3>
+                        <pre><code>&lt;label for="email"&gt;
+    Correo electrónico:
+&lt;/label&gt;
+&lt;input 
+    type="email" 
+    id="email" 
+    name="email"
+    required
+    aria-describedby="email-help"&gt;
+&lt;span id="email-help"&gt;
+    Ingrese un correo válido
+&lt;/span&gt;</code></pre>
+                    </div>
+                    <p class="explicacion">Las etiquetas asociadas y descripciones claras ayudan a los usuarios a entender qué información se espera en cada campo.</p>
+                </article>
+
+                <!-- Principio 4: Robusto -->
+                <article class="wcag-card">
+                    <div class="wcag-icono robusto">4</div>
+                    <h2>Robusto</h2>
+                    <p>El contenido debe ser lo suficientemente robusto para ser interpretado por una amplia variedad de tecnologías de asistencia.</p>
+                    <div class="codigo-ejemplo">
+                        <h3>Ejemplo: HTML semántico válido</h3>
+                        <pre><code>&lt;nav role="navigation" 
+     aria-label="Navegación principal"&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="#inicio"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#servicios"&gt;Servicios&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+                    </div>
+                    <p class="explicacion">El uso de HTML semántico y atributos ARIA garantiza compatibilidad con lectores de pantalla y otras tecnologías de asistencia.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    </main>
+
+    <footer id="footer">
+    <div id="Nombre">
+        <p><b>Keylin Rojas Obando</b></p>
+    </div>
+    <div id="Referencias">
+        <p><b>Referencias</b></p>
+        <ul>
+        <li><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/es" target="_blank">W3C - Introducción a la Accesibilidad Web</a></li>
+        <li><a href="https://developer.mozilla.org/es/docs/Web/Accessibility" target="_blank">MDN Web Docs - Accesibilidad</a></li>
+        <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank">Nielsen Norman Group - Heurísticas de Usabilidad</a></li>
+        
+        </ul>
+    </div>
+    </footer>
+</body>
+</html>
