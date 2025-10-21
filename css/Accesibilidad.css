@@ -19,6 +19,45 @@
     margin-top: 20px;
     }
 
+    /* --- Enlace para saltar al contenido (a11y) --- */
+    .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: auto;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
+    .skip-link:focus {
+        position: fixed;
+        left: 16px;
+        top: 16px;
+        width: auto;
+        height: auto;
+        padding: 10px 14px;
+        background: #34345B;
+        color: #F1EAD0;
+        border-radius: 6px;
+        z-index: 10000;
+        outline: 2px solid #F3C8DD;
+    }
+
+    /* --- Estilos de enfoque visibles para teclado --- */
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+        outline: 2px solid #D183A9;
+        outline-offset: 2px;
+        border-radius: 4px;
+    }
+
+    /* Utilidad para contenidos solo visibles para lectores de pantalla */
+    .visually-hidden {
+        position: absolute !important;
+        height: 1px; width: 1px;
+        overflow: hidden;
+        clip: rect(1px, 1px, 1px, 1px);
+        white-space: nowrap; /* evita el salto de línea */
+    }
+
     /* --- Imagen de volver --- */
     #volver img {
     width: 300px;

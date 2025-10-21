@@ -8,14 +8,16 @@
 </head>
 
 <body>
+    <a href="#main" class="skip-link">Saltar al contenido principal</a>
     <div id="volver">
-    <a href="index.html">
+    <a href="index.html" aria-label="Volver a la página principal">
         <img src="../resources/seo/Volver.png" alt="Volver">
     </a>
     </div>
 
     <div id="outer">
     <header>
+        <h1 class="visually-hidden">Accesibilidad Web</h1>
         <div id="header-content">
         <div class="seo-layout">
             <div class="seo-texto">
@@ -34,7 +36,7 @@
     </header>
     </div>
 
-    <nav id="navegacion-rapida">
+    <nav id="navegacion-rapida" aria-label="Navegación rápida">
     <div id="menu-nav">
         <ul>
         <li><a href="#Importancia">Importancia</a></li>
@@ -44,7 +46,7 @@
     </div>
     </nav>
 
-    <main>
+    <main id="main" role="main">
     <section id="Importancia">
         <div class="seo-layout">
         <div class="SeoImagen">
